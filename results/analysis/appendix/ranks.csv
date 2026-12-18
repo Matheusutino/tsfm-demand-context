@@ -1,0 +1,10 @@
+method,average rank
+Activity-Weighted Transfer,3.25
+Global Transfer,3.625
+Soft-DTW groups,4.05
+Diverse groups,4.45
+Activity-level groups,4.55
+Random groups,4.55
+Global Context,6.0
+Individual,6.825
+Moving median,7.7

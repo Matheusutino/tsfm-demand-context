@@ -1,0 +1,19 @@
+backend: timesfm3
+model_id: google/timesfm-3.0-pytorch
+model_revision: 43046b85ec22d584a13f8098c2ed39c889e129c2
+source_revision: 918df02c9d366b2145bc5876135fa2131d3ed2a6
+model_cache: data/foundation_models
+device: cuda
+dtype: float32
+horizon: 4
+point_rule: q50
+individual_batch_size: 32
+use_symmetric_averaging: false
+sort_quantiles: false
+softdtw:
+  gamma: 0.1
+  window_periods: 52
+  bin_periods: 2
+kmedoids:
+  n_init: 5
+  max_iter: 100

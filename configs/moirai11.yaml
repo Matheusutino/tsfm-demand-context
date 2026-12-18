@@ -1,0 +1,21 @@
+backend: moirai11
+model_id: Salesforce/moirai-1.1-R-base
+model_revision: a0358780de4cdd7ac7963b12ae9985d225d55026
+source_revision: cfd46d4510ed8896f263116f32928eede05b0a75
+model_cache: data/foundation_models
+device: cuda
+dtype: float32
+horizon: 4
+point_rule: q50
+patch_size: 16
+num_samples: 1024
+sampling_seed: 1729
+sampling_device: cpu
+individual_batch_size: 32
+softdtw:
+  gamma: 0.1
+  window_periods: 52
+  bin_periods: 2
+kmedoids:
+  n_init: 5
+  max_iter: 100

@@ -1,0 +1,20 @@
+backend: chronos2
+model_id: amazon/chronos-2
+model_revision: 29ec3766d36d6f73f0696f85560a422f50e8498c
+model_cache: data/foundation_models
+device: cuda
+dtype: float32
+attention_implementation: sdpa
+query_chunk: 64
+feedforward_chunk: 512
+cuda_allocator: expandable_segments:True
+individual_batch_size: 128
+horizon: 4
+softdtw:
+  gamma: 0.1
+  window_periods: 52
+  bin_periods: 2
+kmedoids:
+  n_init: 5
+  max_iter: 100
+point_rule: q50

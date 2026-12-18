@@ -1,0 +1,20 @@
+backend: toto313m
+model_id: Datadog/Toto-2.0-313m
+model_revision: a7bab288f5e95f8606f8306f86659357e1c001ef
+source_revision: 44ea4e88852228039564aa3e76fac26aafac0803
+model_cache: data/foundation_models
+device: cuda
+dtype: float32
+horizon: 4
+point_rule: q50
+individual_batch_size: 32
+decode_block_size: null
+scaler_fallback_min_obs: 0
+quantile_real_cap_k: 0.0
+softdtw:
+  gamma: 0.1
+  window_periods: 52
+  bin_periods: 2
+kmedoids:
+  n_init: 5
+  max_iter: 100

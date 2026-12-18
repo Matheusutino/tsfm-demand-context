@@ -1,0 +1,26 @@
+# Local environments and build artifacts
+.venv*/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+
+# Editors and OS
+.vscode/
+.idea/
+.claude/settings.local.json
+*.swp
+.DS_Store
+
+# Data and model weights are not redistributed
+/data/
+
+# Runs and caches are large; only the final analyses (tables, reports, PDF figures) are tracked
+/results/*
+!/results/analysis/
+*.log

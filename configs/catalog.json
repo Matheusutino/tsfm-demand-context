@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "datasets": [
+    {
+      "id": "online_retail",
+      "title": "Online Retail II",
+      "frequency": "weekly",
+      "cohort_skus": 4347,
+      "family_count": null,
+      "frozen_data": "data/processed/v10/online_retail"
+    },
+    {
+      "id": "dominicks",
+      "title": "Dominick’s",
+      "frequency": "weekly",
+      "cohort_skus": 1270,
+      "family_count": 3,
+      "frozen_data": "data/processed/v10/dominicks"
+    },
+    {
+      "id": "historicas",
+      "title": "Historical Sales",
+      "frequency": "monthly",
+      "cohort_skus": 1238,
+      "family_count": 5,
+      "frozen_data": "data/processed/v10/historicas"
+    },
+    {
+      "id": "food_demand",
+      "title": "Food Demand (centre–meal)",
+      "frequency": "weekly",
+      "cohort_skus": 3588,
+      "family_count": 14,
+      "frozen_data": "data/processed/v10/food_demand",
+      "documentation": "docs/FOOD_DEMAND.md"
+    },
+    {
+      "id": "uci_weekly",
+      "title": "UCI Sales Transactions Weekly",
+      "frequency": "weekly",
+      "cohort_skus": 804,
+      "family_count": null,
+      "frozen_data": "data/processed/v10/uci_weekly",
+      "documentation": "docs/UCI_WEEKLY.md",
+      "protocol_note": "short-history protocol: 26-week window, 13-week seasonal naive, origins 28-48"
+    }
+  ]
+}

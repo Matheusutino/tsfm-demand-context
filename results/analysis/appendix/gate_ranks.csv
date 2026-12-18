@@ -1,0 +1,9 @@
+method,average rank
+Activity-Weighted Transfer,3.0
+Fixed-decay gate,3.15
+One weight (Global Transfer),4.075
+"One weight, random groups",4.15
+Volume-only gate,4.25
+Soft-DTW groups alone,4.85
+Equal Transfer (w = 0.5),4.95
+Individual,7.575
